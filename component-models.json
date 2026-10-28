@@ -613,7 +613,7 @@
         "name": "image",
         "label": "Background Image",
         "description": "Select a Dynamic Media delivery URL via the custom asset picker.",
-        "configUrl": "https://frescopa.scene7.com/tools/asset-selector/image.config.json"
+        "configUrl": "https://image-config.tiiny.site/image-config.json"
       },
       {
         "component": "text",
