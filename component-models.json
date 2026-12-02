@@ -613,7 +613,7 @@
         "name": "image",
         "label": "Background Image",
         "description": "Select a Dynamic Media delivery URL via the custom asset picker.",
-        "configUrl": "https://image-config.tiiny.site/image-config.json"
+        "configUrl": "https://main--eds-dm-showcase--ritwiksrivastava.aem.page/tools/asset-selector/image.config.json"
       },
       {
         "component": "text",
