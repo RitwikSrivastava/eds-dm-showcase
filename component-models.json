@@ -613,7 +613,7 @@
         "name": "image",
         "label": "Background Image",
         "description": "Select a Dynamic Media delivery URL via the custom asset picker.",
-        "configUrl": "https://author-p66302-e574366.adobeaemcloud.com/ui#/aem/assetdetails.html/content/dam/eds-dm-showcase/igconfig.json"
+        "configUrl": "https://publish-p66302-e574366.adobeaemcloud.com/content/dam/eds-dm-showcase/igconfig.json"
       },
       {
         "component": "text",
