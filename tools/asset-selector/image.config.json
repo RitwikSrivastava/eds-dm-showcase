@@ -3,8 +3,7 @@
       "delivery-p66302-e574366.adobeaemcloud.com"
     ],
    "aemTierType": [
-        "delivery",
-        "author"
+        "delivery"
     ],
     "expiryOptions": {
         "allowSelectionAndDrag": false
