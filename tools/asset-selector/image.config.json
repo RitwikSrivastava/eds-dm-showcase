@@ -9,5 +9,5 @@
         "allowSelectionAndDrag": false
     },
     "alwaysUseDMDelivery": true,
-    "useVanityId": true,      
+    "useVanityId": true   
 }
