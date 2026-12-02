@@ -613,7 +613,7 @@
         "name": "image",
         "label": "Background Image",
         "description": "Select a Dynamic Media delivery URL via the custom asset picker.",
-        "configUrl": "https://main--eds-dm-showcase--ritwiksrivastava.aem.page/tools/asset-selector/image.config.json"
+        "configUrl": "https://bronze-chiquita-35.tiiny.site/json/igconfig.json"
       },
       {
         "component": "text",
